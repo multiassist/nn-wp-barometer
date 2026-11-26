@@ -2,7 +2,7 @@
 Contributors: nakamotonotes
 Tags: bitcoin, crypto, indicator, widget, shortcode
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0.0
 License: GPLv2 or later
